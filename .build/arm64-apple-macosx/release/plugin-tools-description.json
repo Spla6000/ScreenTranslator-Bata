@@ -1,0 +1,561 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.ScreenTranslator-arm64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/sources",
+      "importPath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/HotkeyManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/L10n.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/Main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/MainWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/SessionController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/TriggerManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Capture/ScreenCaptureService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/OCRService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/WordBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/OverlayWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/SelectionView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/AppSettings.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/KeychainHelper.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/DeepLProvider.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationPopup.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationProvider.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyViewController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "ScreenTranslator",
+      "moduleOutputPath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/Modules/ScreenTranslator.swiftmodule",
+      "objects" : [
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore.swift.o",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "8",
+        "-serialize-diagnostics",
+        "-O",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "ScreenTranslator_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "screentranslator_newui"
+      ],
+      "outputFileMapPath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/Modules/ScreenTranslator.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/AppDelegate.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/HotkeyManager.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/L10n.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/Main.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/MainWindow.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/SessionController.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/TriggerManager.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Capture/ScreenCaptureService.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/OCRService.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/WordBox.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/OverlayWindow.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/SelectionView.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/AppSettings.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/KeychainHelper.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/DeepLProvider.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationPopup.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationProvider.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyStore.swift",
+        "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyViewController.swift"
+      ],
+      "tempsPath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "ScreenTranslator" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "ScreenTranslator",
+      "-package-name",
+      "screentranslator_newui",
+      "-c",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/AppDelegate.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/HotkeyManager.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/L10n.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/Main.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/MainWindow.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/SessionController.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/TriggerManager.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Capture/ScreenCaptureService.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/OCRService.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/WordBox.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/OverlayWindow.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/SelectionView.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/AppSettings.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/KeychainHelper.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/DeepLProvider.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationPopup.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationProvider.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyStore.swift",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyViewController.swift",
+      "-I",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "8",
+      "-serialize-diagnostics",
+      "-O",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "ScreenTranslator_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "screentranslator_newui",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "ScreenTranslator" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/HotkeyManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/L10n.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/Main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/MainWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/SessionController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/TriggerManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Capture/ScreenCaptureService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/OCRService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/WordBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/OverlayWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/SelectionView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/AppSettings.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/KeychainHelper.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/DeepLProvider.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationPopup.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationProvider.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyViewController.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/sources"
+    },
+    "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.product/Objects.LinkFileList"
+    },
+    "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

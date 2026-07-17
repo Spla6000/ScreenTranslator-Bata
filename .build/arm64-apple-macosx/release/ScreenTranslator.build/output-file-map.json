@@ -1,0 +1,121 @@
+{
+  "": {
+    "dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenTranslator.d",
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenTranslator.o",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/primary.swiftdeps"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/AppDelegate.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppDelegate.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/HotkeyManager.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/HotkeyManager.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/L10n.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/L10n.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/Main.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/Main.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/MainWindow.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/MainWindow.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/SessionController.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SessionController.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/App/TriggerManager.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TriggerManager.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Capture/ScreenCaptureService.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/ScreenCaptureService.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/OCRService.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OCRService.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/OCR/WordBox.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/WordBox.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/OverlayWindow.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/OverlayWindow.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Overlay/SelectionView.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/SelectionView.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/AppSettings.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/AppSettings.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Settings/KeychainHelper.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/KeychainHelper.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/DeepLProvider.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/DeepLProvider.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationPopup.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationPopup.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Translation/TranslationProvider.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/TranslationProvider.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyStore.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyStore.dia"
+  },
+  "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/Sources/ScreenTranslator/Vocabulary/VocabularyViewController.swift": {
+    "object": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController.swift.o",
+    "swiftmodule": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController~partial.swiftmodule",
+    "swift-dependencies": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController.swiftdeps",
+    "diagnostics": "/Users/tadatoshisugimoto/Documents/ScreenTranslator-NewUI/.build/arm64-apple-macosx/release/ScreenTranslator.build/VocabularyViewController.dia"
+  }
+}
